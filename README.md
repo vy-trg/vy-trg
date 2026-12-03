@@ -8,7 +8,7 @@ Second-year Bachelor of Information Technology (Software Development) student at
 |---|---|
 | **Languages** | Java, JavaScript, Python, SQL |
 | **Backend** | Node.js, Express, Socket.IO, Passport |
-| **Frontend** | HTML, CSS, Leaflet, p5.js, JavaFX, Streamlit |
+| **Frontend** | HTML, CSS, EJS, Leaflet, Tesseract.js, p5.js, JavaFX, Streamlit |
 | **Database** | PostgreSQL, MySQL |
 | **Testing** | JUnit 5, Mockito, pytest, node:test |
 | **Tools** | Git, GitHub, GitHub Actions, Docker, Render, pandas, Maven, IntelliJ IDEA, VS Code |
@@ -22,6 +22,10 @@ Live trains, buses, trams and ferries for South East Queensland. An Express serv
 ### Focus Tracker
 Pomodoro timer that saves every focus session to your own account: REST API with Express and PostgreSQL, login with Passport and bcrypt, shared study rooms over Socket.IO, habits that tick themselves off, offline mode, and tests in CI on every pull request.
 🌐 [Live Demo](https://focus-tracker-2ooe.onrender.com) · 🔗 [Repository](https://github.com/vy-trg/focus-tracker)
+
+### Tap & Pat
+Paste or scan a skincare ingredient list and see which of 83 known actives it holds, each explained with a source link (DermNet, AAD, PubMed Central). Plans morning and evening routines and flags conflicts only on the days two actives meet. Label photos are read in the browser with Tesseract.js. Node.js, Express, PostgreSQL, Passport, CSRF protection, 674 tests in CI.
+🌐 [Live Demo](https://skincare-routine-checker.onrender.com/) · 🔗 [Repository](https://github.com/vy-trg/skincare-routine-checker)
 
 ### TariffCheck
 Finds the cheapest Queensland electricity plan from real half-hourly usage, pricing flat, block and time-of-use tariffs with Decimal. Python, pandas and Streamlit, with 82 pytest tests, CI and a written test plan.
