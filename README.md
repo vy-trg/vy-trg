@@ -1,6 +1,8 @@
 # Hi there, I'm Vy Truong 👋
 
-Second-year Bachelor of Information Technology (Software Development) student at Griffith University, graduating in 2027. Seeking a software development internship or vacation program to apply technical and analytical skills in a professional environment.
+Penultimate-year Bachelor of Information Technology (Software Development) student at Griffith University (graduating 2027) and Software Engineering Intern at SkillPixel, where I fix bugs and ship changes on a production codebase through code review and a beta-to-production release process. Open to full-stack, backend and QA roles in Brisbane, including WIL, part-time and graduate positions.
+
+🌐 Portfolio: [vy-trg.github.io/portfolio](https://vy-trg.github.io/portfolio/)
 
 ## 💻 Tech Stack
 
@@ -11,7 +13,7 @@ Second-year Bachelor of Information Technology (Software Development) student at
 | **Frontend** | HTML, CSS, EJS, Leaflet, Tesseract.js, p5.js, JavaFX, Streamlit |
 | **Database** | PostgreSQL, MySQL |
 | **Testing** | JUnit 5, Mockito, pytest, node:test |
-| **Tools** | Git, GitHub, GitHub Actions, Docker, Render, pandas, Maven, IntelliJ IDEA, VS Code |
+| **Tools** | Git, GitHub, GitHub Actions, Docker, Render, PostHog, Redis, pandas, Maven, IntelliJ IDEA, VS Code |
 
 ## 🚀 Projects
 
